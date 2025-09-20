@@ -1,0 +1,556 @@
+body {
+  box-sizing: border-box;
+  margin: 0;
+}
+ul {
+  list-style: none;
+}
+
+#home-bg {
+  background-image: url(../images/drew-coffman-1872.jpg);
+  height: 100vh;
+  background-size: 100% 100%;
+  background-position: center;
+}
+ nav {
+  background-color: rgba(146, 141, 141, 0.25);
+  display: flex;
+  justify-content: space-between;
+}
+nav .image {
+  width: 15%;
+}
+nav .image img {
+  width: 100%;
+}
+
+nav .nv-link ul {
+  display: flex;
+}
+
+nav .nv-link ul li {
+  padding: 5px 20px;
+}
+nav .nv-link ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  font-size: 18px;
+  color: #be9f77;
+  text-shadow: 3px 10px 3px rgb(0, 0, 0);
+  transition: all 1s;
+}
+
+nav .nv-link ul li a:hover {
+  color: rgb(112, 104, 77);
+  /* border-bottom: 1px solid rgb(235, 214, 156); */
+  padding-bottom: 10px;
+  position: relative;
+  border-bottom: 30px;
+}
+nav .nv-link ul li a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: rgb(235, 214, 156);
+  transform: scalex(0);
+  transition: 1s;
+}
+nav .nv-link ul li a:hover::after {
+  transform: scaleX(1);
+}
+
+#home .btn .btn1,
+.btn2 {
+  background: transparent;
+  padding: 10px;
+  font-size: 22px;
+  font-weight: 600;
+  color: rgb(248, 248, 248);
+}
+
+#home .btn .btn1:hover {
+  background-color:#7780be89;
+  text-shadow: 3px 10px 3px rgb(0, 0, 0);
+  transition: all 1s;
+  font-weight: 600;
+}
+
+#home .btn .btn2:hover {
+  background-color: #7780be7e;
+  text-shadow: 3px 10px 3px rgb(0, 0, 0);
+  transition: all 1s;
+  font-weight: 600;
+}
+
+#home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+
+  height: 80vh;
+  color: rgb(255, 254, 253);
+
+  font-style: italic;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* -----------end-index----------- */
+ .nv-about {
+  background-color: rgba(244, 167, 194, 0.944);
+  display: flex;
+  justify-content: space-between;
+  
+}
+nav .nv-link ul li a {
+  text-decoration: none;
+  color: rgba(23, 22, 22, 0.986);
+  font-weight: 600;
+  font-size: 18px;
+  text-shadow: 3px 10px 3px rgb(0, 0, 0);
+  transition: all 1s;
+}
+nav .nv-link ul li a:hover{
+ color: rgb(112, 127, 130);
+
+}
+
+
+
+#about {
+  /* background-color: chocolate; */
+  height: 75vh;
+  justify-content: space-evenly;
+  display: flex;
+  margin: 25px;
+}
+
+#about .image {
+  width: 39%;
+}
+
+#about .image img {
+  width: 100%;
+}
+#about .image img:hover {
+  box-shadow: rgba(123, 111, 111, 0.83) 0px 50px 100px -20px,
+    rgba(77, 26, 26, 0.539) 0px 30px 60px -30px,
+    rgba(10, 64, 58, 0.605) 0px -2px 6px 0px inset;
+}
+
+#about .about-contact {
+  /* background-color: #be9f77; */
+  width: 40%;
+  margin-top: 80px;
+}
+#about .about-contact .titel {
+  /* background-color: darkgrey; */
+  height: 40%;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+#about .about-contact .icon {
+  /* background-color: darkslategrey; */
+  height: 25%;
+  margin-top: 50px;
+}
+#about .about-contact .icon i:hover {
+  background-color: rgb(239, 223, 203);
+  color: rgba(152, 67, 67, 0.876);
+  padding: 10px;
+  border-radius: 50px;
+}
+
+#about .about-contact .titel:hover {
+  padding: 50px 0 50px 20px;
+  box-shadow: rgba(145, 109, 109, 0.637) 0px 30px 60px -12px inset,
+    rgba(150, 99, 99, 0.489) 0px 18px 36px -18px inset;
+}
+#about .about-contact .icon:hover {
+  color: brown;
+
+  padding: 50px;
+  box-shadow: rgba(145, 109, 109, 0.637) 0px 30px 60px -12px inset,
+    rgba(150, 99, 99, 0.489) 0px 18px 36px -18px inset;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* -----------------end-about------------------- */
+
+.nv-our {
+ background-color:rgb(240, 195, 210); 
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+#our-offer {
+   /* background-color: chocolate;  */
+  height: 80vh;
+   justify-content: space-evenly; 
+  display: flex;
+  margin: 25px;
+  overflow: hidden;
+  transition :all 1s;
+}
+#our-offer .titel {
+  /* background-color: blanchedalmond; */
+
+  width: 40%;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 110px 15px;
+  transition: all 5s;
+
+}
+ #our-offer .titel:hover {
+box-shadow: rgba(50, 50, 93, 0.627) 0px 50px 100px -20px,
+ rgba(0, 0, 0, 0.677) 0px 30px 60px -30px,
+  rgba(10, 37, 64, 0.767) 0px -2px 6px 0px inset;
+    transform: scale3d(2.2);
+    rotate:360deg;
+}  
+#our-offer .titel h2:hover {
+  color: rgb(68, 53, 53);
+  background-color: pink;
+  text-align: center;
+  border-radius: 50px;
+  /* padding: 5px; */
+  font-size: 30px;
+  padding: 10px;
+
+
+}
+ #our-offer .titel p:hover {
+  color: rgb(68, 53, 53);
+  background-color: rgb(240, 195, 210);
+
+padding: 10px;
+  font-size: 18px;
+} 
+
+#our-offer .image {
+  width: 35%;
+  padding-top: 30px;
+
+}
+
+#our-offer .image img {
+  width: 100%;
+    transition: 5s;
+   
+}
+#our-offer .image img:hover {
+box-shadow: rgba(5, 4, 3, 0.508) 0px 60px 40px -7px;
+    transform: scale(1.2);
+    rotate: 360deg;
+    /* width: 20%; */
+}
+/* -----------------------end our offer---------------- */
+
+
+#nv-gallery{
+background-color: rgba(11, 243, 243, 0.758);}
+.gallery{
+  background-color: rgb(116, 165, 229);
+height:100vh;
+padding:40px 0 ;
+
+}
+
+.gallery .titel{
+  color: beige;
+  text-align: center;
+ 
+}
+.gallery .titel h2:hover{
+
+color:rgb(28, 91, 91);
+/* background: #2a5853; */
+font-size: 40px;
+text-shadow: 2px 25px 4px #1a1818, 0px 1px 1px #eeeeee29, 2px 1px 1px #CCCCCC, 1px 2px 1px #EEEEEE, 3px 2px 1px #CCCCCC, 2px 3px 1px #EEEEEE, 4px 3px 1px #CCCCCC, 3px 4px 1px #EEEEEE, 5px 4px 1px #CCCCCC, 4px 5px 1px #EEEEEE, 6px 5px 1px #CCCCCC, 5px 6px 1px #EEEEEE, 7px 6px 1px #CCCCCC;
+padding: 10px;
+}
+
+
+
+.gallery .our-contact .image{
+  width:70%;
+margin: auto
+
+
+}
+.gallery .our-contact .image img{
+  width: 100%;
+  border: 1px solid black;
+
+border-radius: 20%;
+
+}
+
+.gallery .our-contact{
+  display: flex;
+  justify-content: space-evenly;
+text-align: center;
+margin: 50px;
+transition: all 2s;
+}
+/* .gallery .our-contact {
+  transform: rotate(360deg);
+} */
+
+.gallery .our-contact .dv1{
+background-color: rgb(0, 0, 0);
+color: white;
+font-size: 18px;
+font-weight: 400;
+width:28%;
+height: 100%;
+
+  border: 1px solid black;
+padding: 20px;
+border-radius: 10%;
+overflow: hidden;
+color: burlywood;
+transition: all 1s;
+
+
+}
+.gallery .our-contact .dv1:hover{
+    transform: rotate(360deg);
+
+}
+
+
+
+
+
+.scail{
+transition: all 1s;
+
+}
+.scail:hover{
+transform: scale(1.1);
+  
+}
+
+
+
+
+.gallery .our-contact .dv2{
+/* background-color: rgb(0, 0, 0);
+color: white;
+font-size: 18px;
+font-weight: 400;
+width:28%;
+height: 100%;
+  border: 1px solid black;
+padding: 20px;
+border-radius: 10%;
+
+overflow: hidden; */
+background-color: rgb(0, 0, 0);
+color: white;
+font-size: 18px;
+font-weight: 400;
+width:28%;
+height: 100%;
+
+  border: 1px solid black;
+padding: 20px;
+border-radius: 10%;
+overflow: hidden;
+color: burlywood;
+
+}
+.gallery .our-contact .dv3{
+/* background-color: rgb(0, 0, 0);
+color: white;
+font-size: 18px;
+font-weight: 400;
+width:28%;
+height: 100%;
+
+  border: 1px solid black;
+padding: 20px;
+border-radius: 10%;
+overflow: hidden; */
+background-color: rgb(0, 0, 0);
+color: white;
+font-size: 18px;
+font-weight: 400;
+width:28%;
+height: 100%;
+
+  border: 1px solid black;
+padding: 20px;
+border-radius: 10%;
+overflow: hidden;
+margin-left: 35px;
+color: burlywood;
+
+}
+
+
+.gallery .our-contact span{
+  color: rgb(255, 27, 27);
+}
+
+
+
+
+/* -------------end gallery------------- */
+.blog-nv{
+  background-color: rgba(63, 49, 106, 0.278);
+}
+
+#blog {
+  background-color: #1a1818;
+  color: #ffffff;
+}
+.blog-menu{
+   background-color: #df6ac82c;
+  padding: 40px 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.menu-titel{
+  /* background-color: aqua; */
+  text-align: center;
+  padding: 30px 0;
+}
+.content-titel{
+  text-align: center;
+  padding: 30px 0;
+}
+.dv1{
+  /* background-color: #46d539; */
+  width: 50%;
+  display: flex ;
+  justify-content: space-around;
+  align-items:center ;
+  margin: auto;
+}
+
+.contact-item{
+  padding: 25px;
+  background-color: rgba(144, 104, 64, 0.576);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+.item{
+  width: 30.333%;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.item .image img{
+  width: 100%;
+  height: 350px;
+}
+#blog span{
+  color: red;
+}
+
+
+
+     /* --------start--contact */
+.nv-footer{
+
+background-color: #e67614c1;
+}
+
+     #contact {
+      display: flex;
+      justify-content: space-between;
+background-color:#ffaaaad2;
+    }
+     .contact-description{
+      width: 50%;
+
+     }
+
+     .contact-detils{
+      display: flex;
+      flex-direction: column;
+     }
+      .contact-detils span{
+        margin: 10px;
+      }
+
+
+
+     .contact-map{
+      width: 45%;
+     }
+.footer{
+background-color:  #437057;  display: flex;
+color: rgb(215, 213, 213);
+display: flex;
+font-size: 18px;
+padding: 20px;
+}
+
+.caption1   {
+  width: 24%;
+  transform: rotate(360deg);
+}
+
+ .caption2 {
+  width: 24%;
+margin-right: 20px;
+ }
+
+
+@
+
+
+
+.caption3{
+  width: 24%;
+  margin-left: 18px;
+
+}
+
+.caption4{
+    width: 24%;
+
+
+}
+
+.contact-description i:hover{
+  color: #437057;
+  background-color: #EEEEEE;
+padding: 15px;
+border-radius: 50%;
+
+}
+.contact-description span:hover{
+  color:purple;
+}
+
+
+.footer:hover{
+background-color: #e67614c1;
+  color: #1f392c;
+}
